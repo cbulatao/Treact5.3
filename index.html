@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treact</title>
+    <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <script src="https://kit.fontawesome.com/4aefddec26.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</head>
+
+
+<body>
+    <section id="landing">
+        <nav>
+           <div class="row nav__row">
+            <div class="nav__logo">
+                <img src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg" class="logo" alt="">
+               <div class="nav__logo--title"> Treact </div>    
+            </div>
+            <ul class="nav__links">
+                   <li><a href="#about">About</a></li>
+                   <li><a href="#blog">Blog</a></li>
+                   <li><a href="#pricing">Pricing</a></li>
+                   <li><a href="#contact us">Contact Us</a></li>
+                   <li><a href="#login">Login</a></li>
+                   <li><a href="#sign-up"Class="btn-primary">Sign Up</a></li>
+                   </ul>
+                  <button class="btn__menu btn__menu--open" onclick="openMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                 </button>
+                 <div class="menu__backdrop">
+                  <button class="btn_menu btn__menu--close" onclick="closeMenu()">
+                    <i class="fa-solid fa-times"></i>
+                  </button>
+                  <ul class="menu__links">
+                    <li class="menu__list">
+                      <a href="#header" class="menu__link" onclick="closeMenu()">About</a>
+                      </li>
+                       <li class="menu__list">
+                      <a href="#features" class="menu__link" onclick="closeMenu()">Blog</a>
+                     </li>
+                      <li class="menu__list">
+                      <a href="#pricing" class="menu__link" onclick="closeMenu()">Pricing</a>
+                     </li>
+                      <li class="menu__list">
+                      <a href="#start" class="menu__link" onclick="closeMenu()">Contact Us</a>
+                     </li>
+                     <li class="menu__list">
+                      <a href="#nav" class="menu__link" onclick="closeMenu()">Login</a>
+                     </li>
+                     <li class="menu__list">
+                      <a href="#nav" class="menu__link" onclick="closeMenu()">Sign Up</a>
+                     </li>
+                  </ul>
+                  </div>
+             </nav>
+         </section>  
+      
+        <header>
+            <div class="container">
+             <div class="row">
+                <h1>Beautiful React Templates 
+                <span class="purple"> for you.</span>
+                </h1>
+                <p class="subheader">
+                            Our templates are easy to setup, understand and customize. Fully modular components with a
+                            variety of pages and components.
+                </p>
+                <div class="header_email">
+                    <input type="email" class="header__email--input" placeholder="Your E-mail Address">
+                       <button class="header__email--btn">Get Started</button>
+             </div>
+                <p class="header__customers--title">OUR TRUSTED CUSTOMERS</p>
+                <figure class="header__customer--logo">
+                <img src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png" alt="">
+            </div>
+                <figure class="header__img--wrapper"> 
+                <img src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg" alt class="header__customers">        
+                </div>    
+            </figure>
+        </header>
+        </section>
+        <main>
+       <section id="features">
+      <div class="container">
+        <div class="row">
+          <h2 class="section__title">FEATURES</h2>
+          <h3 class="section__subtitle">
+            We have Amazing
+            <span class="purple">Service.</span>
+          </h3>
+          <p class="section__para">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro fugit
+            laboriosam cumque facere explicabo? Doloribus nam quae odio natus
+            repellat animi veniam adipisci molestias praesentium.
+          </p>
+          <div class="features">
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__description">
+                  <div class="feature__subtitle">Secure</div>
+                  <p class="feature__para">
+                    We strictly only deal with vendors that provide top notch
+                    security.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/support-icon.f9253ffa8cb6ffde5bbaa05eb5136375.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__text">
+                  <div class="feature__subtitle">24/7 Support</div>
+                  <p class="feature__para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea
+                    amet dicta a, repudiandae minima laboriosam minus nihil.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/customize-icon.367468c90fd796009b97fbfba67b2c6a.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__description">
+                  <div class="feature__subtitle">Customizable</div>
+                  <p class="feature__para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea
+                    amet dicta a, repudiandae minima laboriosam minus nihil.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/reliable-icon.1367510a8f0a1bec76dc425d25f92f43.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__description">
+                  <div class="feature__subtitle">Reliable</div>
+                  <p class="feature__para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea
+                    amet dicta a, repudiandae minima laboriosam minus nihil.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/fast-icon.dbb971a73d4805d2fc3bcdacdb55beba.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__description">
+                  <div class="feature__subtitle">Fast</div>
+                  <p class="feature__para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea
+                    amet dicta a, repudiandae minima laboriosam minus nihil.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__row">
+                <figure class="feature__image--wrapper">
+                  <img src="./assets/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg"
+                    alt class="feature__img"/>
+                </figure>
+                <div class="feature__description">
+                  <div class="feature__subtitle">Easy</div>
+                  <p class="feature__para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea
+                    amet dicta a, repudiandae minima laboriosam minus nihil.
+                  </p>
+                </div>
+              </div>
+            </div>    
+          </div>
+         </div>
+        </div>
+    </section>
+        <section id="quality">
+            <div class="quality__container">
+              <div class="quality__text">
+                <h1 class="section__tag">QUALITY WORK</h1>
+                <h2 class="section__item">
+            Designed & Developed by <span class="purple">Professionals.</span>
+            </h2>
+          <p class="section__sub--para">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro fugit
+            laboriosam cumque facere explicabo? Doloribus nam quae odio natus
+            repellat animi veniam adipisci molestias praesentium.
+          </p>
+          <button>Learn More</button>
+          </div>
+            <figure class="quality__img--wrapper">
+            <img src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png" alt class="quality__img">
+            </figure>
+        </div>
+        </section>
+        <section id="steps">
+          <div class="container">
+            <div class="row">
+               <figure class="steps__img--wrapper">
+            <img src="./assets/hero-screenshot-2.241aac1fbc66db29d873.png" alt class="step__img">
+            </figure>
+            
+            <div class="steps__section--description">
+              <h1 class="section__tag" >Steps</h1>
+                <h2 class="section__title"> Easy to <span class="purple">Get Started.</span>
+                </h2>
+                <div class="section__list">
+                  <div class="step">
+                    <div class="step__number"> 01 </div>
+                    <div class="step__text">
+                      <div class="step__subtitle"> Register </div>
+                      <p class="step__info--para"> Create an account with us using Google or Facebook.
+                      </p>
+                     </div>
+                    </div>
+                    <div class="step">
+                      <div class="step__number"> 02 </div>
+                      <div class="step__text">
+                      <div class="step__subtitle"> Download </div>
+                      <p class="step__info--para"> Browse and Download the template that you like from the marketplace.
+                      </p>
+                    </div>
+                   </div>
+                  <div class="step">
+                  <div class="step__number"> 03 </div>
+                    <div class="step__text">
+                      <div class="step__subtitle"> Run</div>
+                      <p class="step__info--para"> Follow the instructions to setup and customize the template to your needs.
+                      </p>
+                      </div>
+                    </div>
+                   </div>
+                   </div>
+            </section>
+          <section id="values">
+            <div class="container">
+              <div class="row">
+                <div class="value__text">
+                <h1 class="section__tag">VALUES</h1>
+                <h2 class="section__item">
+            We Always Abide by Our <span class="purple">Principles.</span>
+            </h2>
+          <p class="section__item--para">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro fugit
+            laboriosam cumque facere explicabo? Doloribus nam quae odio natus
+            repellat animi veniam adipisci molestias praesentium.
+          </p>
+          <div class="values__list"> 
+          <div class="value__subtitle">
+        <div class="value__img--icon">
+            <i class="fa-solid fa-dollar-sign"></i>
+            <h3 class="value__text--item"> Affordable</h3>
+            </div>
+          <p class="section__sub--para">
+            We promise to offer you the best rate we can - at par with the industry standard.
+          </p>
+        </div>     
+           <div class="value__subtitle">
+           <div class="value__img--icon">
+          <i class="fa-solid fa-suitcase"></i>
+             <h3 class="value__text--item"> Profesionalism</h3>
+            </div>
+             <p class="section__sub--para">
+            We assure you that our templates are designed and creted by professional designers.
+          </p>
+          </div>
+          </div>
+          <button>Learn More</button>
+              </div>
+             <figure class="value__img--wrapper">
+            <img src="./assets/prototype-illustration.21bc4b3f612a2f257c3d361067582485.svg" alt class="value__img">
+            </figure>
+            </div>
+            </div>
+        </section>
+      <section id="pricing">
+       <div class="container">
+        <div class="row">
+          <h2 class="section__title">PRICING</h2>
+          <h3 class="section__subtitle">
+            Reasonable & Flexible 
+            <span class="purple">Plans.</span>
+          </h3>
+          <p class="section__para">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro fugit
+            laboriosam cumque facere explicabo? Doloribus nam quae odio natus
+            repellat animi veniam adipisci molestias praesentium.
+          </p>
+          <div class="plans">
+            <div class="plan">
+              <div class="plan__stripe--personal"> </div>
+                <div class="plan__section">
+                  <div class="plan__type">PERSONAL</div>
+                  <div class="plan__price">$17.99</div>
+                <div class="plan__duration">MONTHLY</div>
+                </div>
+                <div class="plan__category">
+                <div class="plan__group">
+                  For Individuals
+                <p class="plan__coverage">
+                  30 Templates
+                </p>
+                <p class="plan__coverage">
+                  7 Landing Pages
+                </p>
+                <p class="plan__coverage">
+                  12 Internal Pages
+                </p>
+                <p class="plan__coverage">
+                  Basic Assistance
+                </p>
+              </div>
+              </div>
+              <div class="plan__action">
+                <button class="plan__button--personal"> BUY NOW </button>
+              </div>
+              </div>
+            <div class="plan">
+                <div class="plan__sections">
+                  <div class="plan__types">BUSINESS
+                  <div class="plan__prices">$37.99</div>
+                <div class="plan__durations">MONTHLY</div>
+                </div>
+                <div class="plan__category">
+                <div class="plan__groups">
+                  For Small Businesses
+                </div>
+                <p class="plan__coverages">
+                  60 Templates
+                </p>
+                <p class="plan__coverages">
+                  15 Landing Pages
+                </p>
+                <p class="plan__coverages">
+                  22 Internal Pages
+                </p>
+                <p class="plan__coverages">
+                  Priority Assistance
+                </p>
+              </div>
+              <div class="plan__actions">
+                <button class="plan__button--business"> BUY NOW </button>
+              </div>
+              </div>
+              </div>
+              <div class="plan">
+              <div class="plan__stripe--enterprise"> </div>
+                <div class="plan__section">
+                  <div class="plan__type">ENTERPRISE</div>
+                  <div class="plan__price">$57.99</div>
+                <div class="plan__duration">MONTHLY</div>
+                </div>
+                <div class="plan__category">
+                <div class="plan__group">
+                  For Large Companies
+                </div>
+                <p class="plan__coverage">
+                  90 Templates
+                </p>
+                <p class="plan__coverage">
+                  27 Landing Pages
+                </p>
+                <p class="plan__coverage">
+                  37 Internal Pages
+                </p>
+                <p class="plan__coverage">
+                  Personal Assistance
+                </p>
+              </div>
+              <div class="plan__action">
+                <button class="plan__button--enterprise"> BUY NOW </button>
+              </div>
+              </div>
+      </section>
+      <section id="testomonials">
+        <div class="container">
+          <div class="row">
+             <figure class="testimonials__img--wrapper">
+            <img src="./assets/love-illustration.c759090fa833369ad6ffb6eb19cacb3e.svg" alt class="testimonial__img">
+            </figure>
+            </div>
+            <div class="testimonial__section--description">
+              <h1 class="tag__line" >TESTIMONIALS</h1>
+                <h2 class="testimonial__title"> Our Clients <span class="purple">Love Us.</span>
+                </h2>
+                <p class="testimonial__section--para">
+                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro fugit
+                   laboriosam cumque facere explicabo? Doloribus nam quae odio natus
+                   repellat animi veniam adipisci molestias praesentium.
+                </p>
+                <div class="testimonial__ratings">
+                   <i class="fas fa-star"></i>
+                   <i class="fas fa-star"></i>
+                   <i class="fas fa-star"></i>
+                   <i class="fas fa-star"></i>
+                   <i class="fas fa-star"></i>
+                </div>
+                <h3 class="testimonial__subtitle"> Amazing User Experience </h3>
+                <p class="testimonial__sub--para">
+                  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                  Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia. Lorem ipsum dolor sit amet, 
+                  consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+                </p>
+                <div class="testimonial__bottom--info">
+                  <div class="testimonial__logo--wrapper">
+                <figure class="testimonial__img--wrapper">
+                  <img src="./assets/photo-1494790108377-be9c29b29330.avif" class="testimonial__picture" alt>
+                </figure>
+                <div class="testimonial__logo--title">
+                <div class="testimonial__name">
+                  Charlotte Hale
+                  </div>
+                  <div class="testimonial__title-description">
+                  Director, Delos Inc.
+                  </div>
+                 </div>
+                </div>
+                  <div class="testimonial__direction">
+                  <i class="fa-solid fa-arrow-left"></i>
+                  <i class="fa-solid fa-arrow-right"></i>
+                  </div>
+                  </div>
+                </div>
+        </section>
+        </main>
+         <section id="start">
+        <div class="container">
+          <div class="row">
+              <div class="start__title">
+              Developers all over the world are happily using Treact.
+              <div class="call__action--buttons"></div>
+                <button class="start__button"> Get Started </button>
+                <button class="call__to--action"> Contact Us </button>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+        </section>
+        <footer>
+          <div class="row__footer">
+              <div class="footer__sections">
+                <div class="footer__section">
+                  <div class="footer__section--title">MAIN</div>
+                  <a href class="footer__section--link">
+                      Blog
+                    </a>
+                     <a href class="footer__section--link">
+                      FAQs
+                    </a>
+                     <a href class="footer__section--link">
+                      Support
+                    </a>
+                     <a href class="footer__section--link">
+                      About Us
+                    </a>
+                    </div>
+                 <div class="footer__section">
+                  <div class="footer__section--title">PRODUCT</div>
+                  <a href class="footer__section--link">
+                      Log In
+                    </a>
+                     <a href class="footer__section--link">
+                      Personal
+                    </a>
+                     <a href class="footer__section--link">
+                      Business
+                    </a>
+                     <a href class="footer__section--link">
+                      Team
+                    </a>
+                    </div>
+                    <div class="footer__section">
+                  <div class="footer__section--title">PRESS</div>
+                  <a href class="footer__section--link">
+                      Logos
+                    </a>
+                     <a href class="footer__section--link">
+                      Events
+                    </a>
+                     <a href class="footer__section--link">
+                      Stories
+                    </a>
+                     <a href class="footer__section--link">
+                      Office
+                    </a>
+                    </div>
+                    <div class="footer__section">
+                  <div class="footer__section--title">TEAM</div>
+                  <a href class="footer__section--link">
+                      Career
+                    </a>
+                     <a href class="footer__section--link">
+                      Founders
+                    </a>
+                     <a href class="footer__section--link">
+                      Culture
+                    </a>
+                     <a href class="footer__section--link">
+                      Onboarding
+                    </a>
+                    </div>
+                  <div class="footer__section">
+                  <div class="footer__section--title">Legal</div>
+                  <a href class="footer__section--link">
+                      GDPR
+                    </a>
+                     <a href class="footer__section--link">
+                      Privacy Policy
+                    </a>
+                     <a href class="footer__section--link">
+                      Terms of Service
+                    </a>
+                     <a href class="footer__section--link">
+                      Disclaimer
+                    </a>
+                  </div>
+                  </div>
+                  <div class="footer__divider"></div>
+                  <div class="footer__info">
+                  <div class="footer__logo--wrapper">
+                    <figure class="footer__image--wrapper">
+                    <img src="./assets/logo-light.d9a5d1b5be5ea077b26864fdfc2e96a4.svg" alt class="footer__img">
+                  <h1 class="footer__logo--title"> Treact Inc.</h1>
+                   </figure>
+                    <div class="footer__copyright">
+                      © 2018 Treact Inc. All Rights Reserved.
+                      <div class="footer__social--links">
+                      <i class="fa-brands fa-facebook"></i>
+                      <i class="fa-brands fa-twitter"></i>
+                      <i class="fa-brands fa-youtube"></i>
+                    </div>
+                   </div>
+                  </div>
+                  </div>
+                   </div>
+                  </div>
+                  </div>
+                </div>
+                </div>
+            </section>
+        </footer>
+    </header>    
+                            
+  </body>
+
+</html>      
